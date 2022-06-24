@@ -12,4 +12,4 @@ With this pre-release of *GraphQL for Delphi* you can explore the GraphQL query 
 
 ## More
 
-* [Download Slide](https://github.com/lminuti/graphql.wiki/raw/master/GraphQL.pdf) of my talk at [DelphiDay 2022](https://www.delphiday.it/) (Italian)
+* [Download Slide](https://raw.githubusercontent.com/wiki/lminuti/graphql/GraphQL.pdf) of my talk at [DelphiDay 2022](https://www.delphiday.it/) (Italian)
