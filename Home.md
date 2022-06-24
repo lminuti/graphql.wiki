@@ -9,3 +9,7 @@ See more complete documentation at https://graphql.org/.
 ## Getting Started
 
 With this pre-release of *GraphQL for Delphi* you can explore the GraphQL query and call your API. You can see the demo to have an idea of the capabilities of this library.
+
+## More
+
+* [Download Slide](https://github.com/lminuti/graphql.wiki/raw/master/GraphQL.pdf) of my talk at [DelphiDay 2022](https://www.delphiday.it/) (Italian)
